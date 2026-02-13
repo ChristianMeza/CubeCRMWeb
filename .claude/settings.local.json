@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(findstr:*)",
+      "Bash(dir:*)",
+      "Bash(npm i:*)",
+      "Bash(npm start)",
+      "WebFetch(domain:brandfetch.com)",
+      "WebSearch",
+      "WebFetch(domain:www.covisian.com)",
+      "WebFetch(domain:covisian.com)",
+      "Bash(npm run build:*)",
+      "Bash(npx kill-port:*)"
+    ]
+  }
+}

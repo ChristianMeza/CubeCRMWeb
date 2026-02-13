@@ -1,0 +1,94 @@
+
+@use '@angular/material' as mat;
+
+@include mat.core();
+
+html {
+  @include mat.theme((
+    color: (
+      primary: mat.$azure-palette,
+      tertiary: mat.$blue-palette,
+    ),
+    typography: Montserrat,
+    density: -2,
+  ));
+}
+
+/* Background del header */
+  .mat-mdc-header-cell {
+    background:var(--color-primary) !important;
+  }
+
+/* Texto del header */
+.mat-mdc-header-cell {
+  color: #f0eded;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 12px;
+}
+
+
+
+.mat-mdc-cell {
+  padding: 20px;
+  font-size: 11px;
+}
+
+.mat-mdc-paginator {
+  font-size: 12px;
+}
+
+.mat-mdc-paginator-page-size-label {
+  font-size: 10px;
+ color: var(--color-primary);
+  font-weight: 500;
+}
+
+.mat-mdc-paginator-range-label {
+  font-size: 10px;
+ color: var(--color-primary);
+  font-weight: 500;
+}
+
+
+
+/* Quita espacio interno del form-field */
+.mat-mdc-paginator .mat-mdc-form-field-infix {
+  padding: 0 !important;
+  min-height: auto !important;
+}
+
+/* Reduce altura del input interno */
+.mat-mdc-paginator .mat-mdc-select-trigger {
+  height: 28px !important;
+  min-height: 28px !important;
+  padding: 0 4px !important;
+  display: flex;
+  align-items: center;
+}
+
+/* Reduce tamaño de texto del select */
+.mat-mdc-paginator .mat-mdc-select-value {
+  font-size: 10px !important;
+  line-height: 1;
+}
+
+/* Reduce tamaño de la flechita */
+.mat-mdc-paginator .mat-mdc-select-arrow {
+  transform: scale(0.7);
+}
+
+
+.mat-mdc-paginator {
+  display: flex !important;
+  justify-content: center !important;
+}
+
+.mat-mdc-paginator-outer-container {
+  width: 100%;
+  display: flex !important;
+  justify-content: center !important;
+}
+.mat-mdc-paginator-container {
+  justify-content: center !important;
+}
